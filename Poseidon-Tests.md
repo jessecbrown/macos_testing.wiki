@@ -24,6 +24,7 @@ Hashes:
 Compressed poseidon with [UPX](https://upx.github.io/). Enterprise EDR Solution 1 detects it now, but not Enterprise EDR Solution 2.
 
 ./pos_mod_upx
+
 Hashes:
 
 be49560aaaaa74333357c7abb05f89cdcaeb4f661d7467b991353bf4d7cd373e  pos_mod_upx
