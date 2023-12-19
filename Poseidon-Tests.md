@@ -1,7 +1,7 @@
 # Poseidon Tests
 Run off the shelf [Poseidon](https://github.com/MythicAgents/poseidon). 
 
-./pos
+`./pos`
 
 Hashes:
 
@@ -12,9 +12,7 @@ Recreated Poseidon using an option to obfuscate payload
 
 Enterprise EDR Solution 2 quarantined the file and blocked this activity.
 
-
-
-./pos_mod
+`./pos_mod`
 
 Hashes:
 
@@ -23,7 +21,7 @@ Hashes:
 
 Compressed poseidon with [UPX](https://upx.github.io/). Enterprise EDR Solution 1 detects it now, but not Enterprise EDR Solution 2.
 
-./pos_mod_upx
+`./pos_mod_upx`
 
 Hashes:
 
