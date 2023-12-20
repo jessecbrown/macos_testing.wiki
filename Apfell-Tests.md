@@ -1,5 +1,3 @@
-# Apfell Tests
-
 Ran unmodified [apfell](https://github.com/MythicAgents/apfell) in endpoint, blocked by Enterprise EDR Solution 2.
 
 
