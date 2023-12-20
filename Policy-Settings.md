@@ -1,5 +1,3 @@
-# **Policy Settings**
-
 The following section outlines the defined EDR policy settings for this testing.
 
 Firstly, when we are testing on an endpoint with various EDR’s, having them all actively block can cause issues. Our current EDR, which we are deprecating, is put into passive mode, whereby all policy enforcement is disabled. Enterprise EDR Solution 1 and Enterprise EDR Solution 2 are both blocking, but various exclusions are added to ensure no issues occur with both EDRs blocking. I recommend speaking with your EDR provider to ensure the proper exclusions are in place such that one EDR does not block the other. Throughout testing, you may also want to add more exclusions if the EDR/YARA solution starts identifying false positives or if performance issues manifest. Just be mindful that the more exclusions you have, the higher chance a piece of malware hides under that path. So try to limit broad file path exclusions wherever possible.
