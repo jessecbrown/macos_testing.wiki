@@ -1,5 +1,3 @@
-# Sliver Tests
-
 Ran [Sliver C2](https://github.com/BishopFox/sliver) with the default settings using https as C2. No detections initially 🙁
 
 
