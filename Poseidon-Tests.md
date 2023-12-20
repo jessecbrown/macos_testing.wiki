@@ -1,4 +1,3 @@
-# Poseidon Tests
 Run off the shelf [Poseidon](https://github.com/MythicAgents/poseidon). 
 
 `./pos`
