@@ -1,4 +1,3 @@
-# Medusa Tests
 Run [medusa](https://github.com/MythicAgents/Medusa) without python obfuscation.
 
 `python med.py`
