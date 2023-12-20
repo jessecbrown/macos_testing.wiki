@@ -1,15 +1,15 @@
 Cloned, compiled and ran [SwiftBelt](https://github.com/cedowens/SwiftBelt), a MacOs local enumeration tool.
 
-`git clone https://github.com/cedowens/SwiftBelt
+`git clone https://github.com/cedowens/SwiftBelt`
 
-cd SwiftBelt
+`cd SwiftBelt`
 
-swift build
+`swift build`
 
-cd .build/debug/
+`cd .build/debug/`
 
-./SwiftBelt -CheckFDA
+`./SwiftBelt -CheckFDA`
 
-./SwiftBelt -Clipboard
+`./SwiftBelt -Clipboard`
 
-./SwiftBelt -ListUsers`
+`./SwiftBelt -ListUsers`
