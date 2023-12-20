@@ -1,6 +1,3 @@
-# Empire C2 Tests
-
-
 Enterprise EDR Solution 1 and 2 stopped/killed an [empire](https://github.com/BC-SECURITY/Empire) bash stager that I just created.
 
 `#!/bin/bash
