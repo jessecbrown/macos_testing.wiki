@@ -1,0 +1,10 @@
+We can add a level persistence into the prior exercise.
+
+A new file is created to replace “inject.py” named “persistentinject.py”, detailed in Appendix D, which simply checks whenever the Visual Studio Code app is running. If it is, then kill it, and launch our own with the inspect flag and put it in the background. We run this and it is not detected.
+
+`python persistentinject.py`
+
+Hashes:
+
+bb8e608b0a70084d4373db617496e836ac37bef08938ef7ec9aec5bcbdff4eaf  persistentinject.py
+
