@@ -1,4 +1,4 @@
-We can add a level persistence into the prior exercise.
+We can add a level persistence into the prior exercise "Visual Studio Code Process Injection".
 
 A new file is created to replace “inject.py” named “persistentinject.py”, detailed in Appendix D, which simply checks whenever the Visual Studio Code app is running. If it is, then kill it, and launch our own with the inspect flag and put it in the background. We run this and it is not detected.
 
