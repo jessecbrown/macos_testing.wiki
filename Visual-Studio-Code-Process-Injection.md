@@ -1,6 +1,6 @@
 The goal here is to inject javascript shellcode into the Visual Studio Code app, which connects back to our Command and Control server, and allows us to run our Command and Control traffic within the Visual Studio Code trusted process.
 
-We begin by installing Visual Studio Code, this can be found in our Managed Software Center. Then we create a command and control server on our host over port 80. This is done via “c2.py”. Then “inject.py” is used to inject a shell into the Visual Studio Code process. Whereby the shellcode variable contains the code which will initiate a shell within the process. The code for “c2.py” is shown in Appendix B, and “inject.py” in Appendix C.
+We begin by installing Visual Studio Code, this can be found in our Managed Software Center. Then we create a command and control server on our host over port 80. This is done via “c2.py”. Then “inject.py” is used to inject a shell into the Visual Studio Code process. Whereby the shellcode variable contains the code which will initiate a shell within the process. The code for “c2.py” and “inject.py” are given here: https://github.com/lawrence737/EDR-YARA-Testing/tree/main
 
 First, we start the Command and Control server by running “c2.py”.
 
