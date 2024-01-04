@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: No
+* Enterprise YARA Solution: Yes
+
 Ran [Sliver C2](https://github.com/BishopFox/sliver) with the default settings using https as C2. No detections initially 🙁
 
 
