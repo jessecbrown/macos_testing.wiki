@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: Yes (Blocked)
+* Enterprise EDR Solution 2: No
+* Enterprise YARA Solution: No (Detected EvilOSX payload and some modules but not the word doc)
+
 We use a python script to generate a malicious office macro from the EvilOSX framework. The following repos are used: https://github.com/Marten4n6/EvilOSX
 https://github.com/cedowens/EvilOSX_MacroGenerator 
 
