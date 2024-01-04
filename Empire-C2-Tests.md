@@ -1,10 +1,8 @@
 **Detections**
 
-Enterprise EDR Solution 1: Yes (Blocked)
-
-Enterprise EDR Solution 2: Yes (Blocked)
-
-Enterprise YARA Solution: Yes
+* Enterprise EDR Solution 1: Yes (Blocked)
+* Enterprise EDR Solution 2: Yes (Blocked)
+* Enterprise YARA Solution: Yes
 
 Enterprise EDR Solution 1 and 2 stopped/killed an [empire](https://github.com/BC-SECURITY/Empire) bash stager that I just created.
 
