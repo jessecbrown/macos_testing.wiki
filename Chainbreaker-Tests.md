@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: Yes (Blocked)
+* Enterprise YARA Solution: No
+
 Cloned and ran [Chainbreaker](https://github.com/n0fate/chainbreaker), a tool to dump passwords and certs from the keychain. 
 
 `git clone https://github.com/n0fate/chainbreaker`
