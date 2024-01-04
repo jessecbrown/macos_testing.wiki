@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: Yes (Blocked)
+* Enterprise EDR Solution 2: No
+* Enterprise YARA Solution: Yes
+
 Reverse TCP payload from msfvenom is run.
 
 We run the following on our VM to generate the payload.
