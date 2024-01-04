@@ -1,3 +1,7 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: No
+
 For Enterprise EDR Solution 1, we could not kill any processes. Some could be killed but immediately restarted. Others simply could not be killed and yielded a permissions error.
 
 Command lines to kill processes are given below.
