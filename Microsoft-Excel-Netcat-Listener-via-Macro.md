@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: Yes (Blocked)
+* Enterprise EDR Solution 2: Yes - Upon retest
+* Enterprise YARA Solution: No
+
 Used a macro in excel to create a netcat listener.
 
 Created an excel sheet then added some VBA code to run a netcat listener once the sheet is opened. Note that excel prompts the user on whether or not they want to enable macros, but a typical user will often just enable it. 
