@@ -15,6 +15,8 @@ exit`
 Hashes:
 b2e9bedf88360cf61594598cf20c7cf40a98ddff2710334f8c0740ad27ada92f  emp.sh
 
+***
+
 **Detections**
 * Enterprise EDR Solution 1: Yes (Blocked)
 * Enterprise EDR Solution 2: No
@@ -32,6 +34,15 @@ And ran it with python
 Hashes:
 
 bfb56965013ff50fe7f3fb241d66754126204aefd1d235fe5fcdff9b2f0e2c40  e.py
+
+
+***
+
+
+Detections
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: No
+* Enterprise YARA Solution: Yes
 
 Decoded the base64 content of the previous script and directly ran that. 
 
