@@ -1,4 +1,5 @@
 **Detections**
+
 Enterprise EDR Solution 1: Yes (Blocked)
 
 Enterprise EDR Solution 2: Yes (Blocked)
