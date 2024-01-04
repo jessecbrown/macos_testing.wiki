@@ -1,3 +1,8 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: Yes (Blocked)
+* Enterprise YARA Solution: Yes
+
 From the prior test, "Microsoft Word Shell via Macro", we just take the Launcher-2ef41c.py file that was generated and run it.
 
 On the VM, we start the listener.
