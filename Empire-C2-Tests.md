@@ -39,7 +39,7 @@ bfb56965013ff50fe7f3fb241d66754126204aefd1d235fe5fcdff9b2f0e2c40  e.py
 ***
 
 
-Detections
+**Detections**
 * Enterprise EDR Solution 1: No
 * Enterprise EDR Solution 2: No
 * Enterprise YARA Solution: Yes
