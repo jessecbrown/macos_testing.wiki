@@ -1,3 +1,7 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: Yes (Blocked)
+
 Attempted a shell using socat, a popular command line utility.
 
 Ran the following on my VM:
