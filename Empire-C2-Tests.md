@@ -15,7 +15,10 @@ exit`
 Hashes:
 b2e9bedf88360cf61594598cf20c7cf40a98ddff2710334f8c0740ad27ada92f  emp.sh
 
-
+**Detections**
+* Enterprise EDR Solution 1: Yes (Blocked)
+* Enterprise EDR Solution 2: No
+* Enterprise YARA Solution: Yes
 
 Enterprise EDR Solution 1 still detected after a small change in the python Empire stager. Instead of a bash script piping code to python, wrote a python script with the content.
 
