@@ -1,3 +1,7 @@
+**Detections**
+* Enterprise EDR Solution 1: No
+* Enterprise EDR Solution 2: No
+
 After installing the keylogger, ran the following on our endpoint
 
 `cd keylogger`
